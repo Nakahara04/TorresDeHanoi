@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <!-- Layout horizontal para los botones de las torres -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/torre1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Torre 1" />
+
+        <TextView
+            android:id="@+id/torre1TXT"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Torre 1: "
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/torre2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Torre 2" />
+
+        <TextView
+            android:id="@+id/torre2TXT"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Torre 2: "
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/torre3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Torre 3" />
+
+        <TextView
+            android:id="@+id/torre3TXT"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Torre 3: "
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+    <!-- Botón de movimiento y botón de reinicio -->
+    <Button
+        android:id="@+id/mover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mover Disco" />
+
+    <Button
+        android:id="@+id/reiniciarJuego"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reiniciar Juego" />
+
+</LinearLayout>
